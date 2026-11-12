@@ -1,0 +1,11 @@
+Nov 12 09:00:12 server sshd[1201]: Accepted password for alice from 192.168.1.10 port 51234 ssh2
+Nov 12 09:02:15 server sshd[1202]: Failed password for invalid user admin from 203.0.113.50 port 51235 ssh2
+Nov 12 09:02:20 server sshd[1203]: Failed password for invalid user admin from 203.0.113.50 port 51236 ssh2
+Nov 12 09:02:25 server sshd[1204]: Failed password for invalid user admin from 203.0.113.50 port 51237 ssh2
+Nov 12 09:02:30 server sshd[1205]: Failed password for invalid user root from 203.0.113.50 port 51238 ssh2
+Nov 12 09:02:35 server sshd[1206]: Failed password for alice from 198.51.100.25 port 51239 ssh2
+Nov 12 09:03:00 server sshd[1207]: Accepted password for bob from 192.168.1.20 port 51240 ssh2
+Nov 12 09:04:10 server sshd[1208]: Failed password for alice from 198.51.100.25 port 51241 ssh2
+Nov 12 09:04:15 server sshd[1209]: Failed password for alice from 198.51.100.25 port 51242 ssh2
+Nov 12 09:05:00 server sshd[1210]: Accepted password for alice from 192.168.1.10 port 51243 ssh2
+
