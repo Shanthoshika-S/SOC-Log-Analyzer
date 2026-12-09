@@ -1,0 +1,69 @@
+
+{
+  "Records": [
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-12-09T03:15:00Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "203.0.113.50",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "admin"
+      },
+      "responseElements": {
+        "ConsoleLogin": "Failure"
+      },
+      "errorCode": "Failed authentication"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-12-09T03:16:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "CreateAccessKey",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "203.0.113.50",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "admin"
+      }
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-12-09T03:17:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "AttachUserPolicy",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "203.0.113.50",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "admin"
+      }
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-12-09T03:18:00Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "AuthorizeSecurityGroupIngress",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "203.0.113.50",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "admin"
+      }
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-12-09T03:19:00Z",
+      "eventSource": "cloudtrail.amazonaws.com",
+      "eventName": "StopLogging",
+      "awsRegion": "ap-southeast-1",
+      "sourceIPAddress": "203.0.113.50",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "admin"
+      }
+    }
+  ]
+}
